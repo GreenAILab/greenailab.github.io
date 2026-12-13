@@ -601,3 +601,33 @@ html body,html body :is(h1,h2,h3,h4,h5,h6,button,summary,.wordmark,.eyebrow,.ind
 }
 
 .mast .wordmark b,.site-footer .wordmark b { color:inherit; }
+
+/* V10 — compact identity, complete paper titles, and inline research diagrams. */
+.mast .wordmark picture { display:block; line-height:0; }
+.mast .wordmark img { display:block; width:clamp(163px,17vw,208px); height:auto; max-width:100%; }
+.site-footer .wordmark img { display:block; width:168px; height:auto; max-width:100%; }
+.mast-inner { gap:clamp(12px,2.1vw,28px); }
+.paper-list h3,.publication-note h3 { font-size:clamp(16px,1.55vw,19px); line-height:1.28; font-weight:400; letter-spacing:0; overflow-wrap:break-word; }
+.paper-list li { padding-block:14px; }
+.publication-note h3 a { text-decoration:none; }
+.publication-note h3 a:hover { text-decoration:underline; }
+.research-flow { margin:19px 0 23px; padding:13px 0 15px; border-block:1px solid var(--guide-line); }
+.overview-flow { margin:28px 0 0; }
+.research-flow figcaption { margin:0 0 11px; color:var(--ink); font-size:17px; font-weight:400; }
+.research-flow ol { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:28px; margin:0; padding:0; list-style:none; }
+.research-flow li { min-width:0; position:relative; padding:10px 11px 9px; margin:0; border-top:2px solid #6e9a87; background:#edf2eb; }
+.research-flow li:nth-child(2) { border-color:#8194aa; background:#eef1f3; }
+.research-flow li:not(:last-child)::after { content:""; position:absolute; right:-18px; top:19px; width:8px; height:8px; transform:rotate(45deg); border-top:1px solid #4f6966; border-right:1px solid #4f6966; }
+.research-flow strong { display:block; font-size:15px; font-weight:600; color:var(--evergreen); margin-bottom:3px; line-height:1.28; }
+.research-flow li > span { display:block; font-size:13px; line-height:1.36; color:var(--body); }
+@media (max-width:760px) {
+  .mast .wordmark img { width:163px; height:auto; }
+  .mast-inner { gap:0 12px; }
+  .site-footer .wordmark img { width:155px; }
+  .paper-list h3,.publication-note h3 { font-size:16px; }
+}
+@media (max-width:580px) {
+  .research-flow ol { grid-template-columns:1fr; gap:13px; }
+  .research-flow li { padding:8px 11px; }
+  .research-flow li:not(:last-child)::after { left:12px; right:auto; top:auto; bottom:-10px; transform:rotate(135deg); width:6px; height:6px; }
+}
