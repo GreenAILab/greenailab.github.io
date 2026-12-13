@@ -1,14 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="72" height="72" viewBox="0 0 72 72">
-<title>Green AI Lab: porcelain circuit seal</title>
-<defs><linearGradient id="e" x2="1" y2="1"><stop stop-color="#155944"/><stop offset="1" stop-color="#0b332b"/></linearGradient></defs>
-<rect x="1" y="1" width="70" height="70" rx="14" fill="url(#e)"/>
-<path d="M36 8c5 0 7 6 11 8s9 1 12 5c3 4 0 8 1 13s4 8 2 12c-2 5-7 5-10 8s-4 9-9 10c-4 1-7-2-12-2s-9 2-13-1c-4-3-3-8-6-12S6 43 7 38s5-7 6-12-1-8 3-12 8-2 13-4c3-1 5-2 7-2Z" fill="#fbf8eb"/>
-<circle cx="36" cy="36" r="20.5" fill="none" stroke="#25557e" stroke-width=".8" opacity=".8"/>
-<g fill="none" stroke="#193f69" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
- <path d="M35 21h-9a4 4 0 0 0-4 4v18a4 4 0 0 0 4 4h16a4 4 0 0 0 4-4v-9"/>
- <path d="M28 17v4m-10 7h4m-4 7h4m-4 7h4m7 5v5m7-5v5m7-5v3m3-8h5"/>
- <path d="M28 39v-9h9c6 0 10-3 10-9m-4 1 4-3 4 4"/>
- <path d="M28 38h9v4"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+<title>Green AI Lab</title>
+<g fill="none" stroke="#164638" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M37 9H24C15.7 9 9 15.7 9 24v16c0 8.3 6.7 15 15 15h16c8.3 0 15-6.7 15-15v-8H39"/>
+ <path d="M23 45V27a4 4 0 0 1 4-4h10l10-10"/>
+ <path d="M23 37h10v10"/>
 </g>
-<circle cx="37" cy="42.5" r="2.35" fill="#1a7251"/>
+<circle cx="49.5" cy="10.5" r="3.3" fill="#264f75"/>
 </svg>

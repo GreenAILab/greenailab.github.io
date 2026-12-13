@@ -437,9 +437,8 @@ a[href]:focus-visible,button:focus-visible,summary:focus-visible { outline-offse
 }
 
 /* V7: porcelain and emerald identity; reading surfaces remain Georgia. */
-@font-face { font-family:"Cormorant Lab"; src:url("brand-serif.woff2") format("woff2"); font-weight:600; font-style:normal; font-display:swap; }
 :root { --porcelain-blue:#234c74; --emerald:#153e33; --guide-line:#c7d1cd; }
-.mast .wordmark,.site-footer .wordmark { font-family:"Cormorant Lab",Georgia,serif; font-weight:600; color:#143d34; font-size:clamp(28px,2.4vw,36px); letter-spacing:-.043em; gap:10px; }
+.mast .wordmark,.site-footer .wordmark { font-family:Georgia,"Times New Roman",serif; font-weight:600; color:#143d34; font-size:clamp(28px,2.4vw,36px); letter-spacing:-.043em; gap:10px; }
 .wordmark b { color:var(--porcelain-blue); font-weight:600; }
 .site-footer .wordmark { font-size:29px; }
 .mast .wordmark img { width:46px; height:46px; }
@@ -512,4 +511,66 @@ a[href]:focus-visible,button:focus-visible,summary:focus-visible { outline-offse
 @media (max-width:540px) {
   .resource-cards,.professional-grid,.appendix-list { grid-template-columns:1fr; }
   .site-footer .wordmark { font-size:25px; }
+}
+
+/* V8: one type family and a compact hierarchy. */
+:root {
+  --serif:Georgia,"Times New Roman",serif;
+  --sans:var(--serif);
+  --mono:var(--serif);
+  --navy:#264f75;
+}
+body { font:16px/1.63 var(--serif); }
+button,summary { font-family:inherit; }
+.line-link > [aria-hidden],.mast-contact > [aria-hidden],.button > [aria-hidden],.card-link > [aria-hidden],.doi > [aria-hidden],.lab-links i,.doctoral i { font-family:inherit; }
+.mast .wordmark,.site-footer .wordmark { font:400 25px/1.12 var(--serif); letter-spacing:-.033em; gap:9px; }
+.wordmark b { font-weight:400; }
+.mast .wordmark img { width:38px; height:38px; }
+.site-footer .wordmark img { width:31px; height:31px; }
+.mast-inner,.book-page .mast-inner { min-height:72px; }
+.mast .navigation a,.mast-contact { font-size:14px; font-weight:600; }
+.research-hero { padding-block:clamp(35px,5.1vw,65px); }
+.research-hero h1,.page-intro h1,.manuscript-hero h1 { font-size:clamp(39px,4.2vw,55px); line-height:1.04; letter-spacing:-.04em; }
+.research-hero .intro { max-width:42ch; }
+.intro { font-size:clamp(17px,1.42vw,19px); }
+.manuscript-hero { padding-block:clamp(41px,5.7vw,72px); }
+.manuscript-subtitle { font-size:clamp(20px,2.1vw,27px); }
+.manuscript-cover img { box-shadow:none; }
+.section,.research-chapters { padding-block:clamp(50px,5.65vw,76px); }
+.section-head h2,h2,.book-paths h2,.book-part > header h2,.project-row h2 { font-size:clamp(29px,3.55vw,42px); line-height:1.11; letter-spacing:-.039em; }
+.chapter h3,.chapter-entry h3,.research-card h3,.person h3,.teaching h3,.professional-grid h3,.resource-group h3 { font-size:clamp(23px,2.55vw,31px); line-height:1.16; }
+.stat strong { font-size:clamp(26px,3.65vw,46px); }
+.research-chapters { border-top:0; }
+.evidence-index { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); border-block:1px solid var(--guide-line); }
+.evidence-index a { display:block; min-width:0; padding:14px clamp(13px,3vw,30px); color:var(--ink); text-decoration:none; }
+.evidence-index a:first-child { padding-left:0; }
+.evidence-index a+a { border-left:1px solid var(--guide-line); }
+.evidence-index a:hover strong { text-decoration:underline; }
+.evidence-index strong { display:block; font-size:19px; font-weight:400; color:var(--evergreen); }
+.evidence-index small { font-size:13px; color:var(--body); }
+.publication-note { display:grid; grid-template-columns:minmax(120px,.32fr) minmax(0,1fr); gap:15px 25px; padding:19px 0; border-bottom:1px solid var(--guide-line); }
+.publication-note h3 { font-size:clamp(23px,2.6vw,29px); font-weight:400; line-height:1.18; }
+.publication-note p:not(.eyebrow) { color:var(--body); margin:7px 0; }
+.contact-expanded > div:first-child > p a { color:inherit; }
+.collaboration-intro { padding-bottom:47px; }
+.collaboration-topics { border-top:1px solid var(--guide-line); }
+.collaboration-card { border-top:1px solid #879990; padding:13px 0 2px; }
+.collaboration-card h3 { margin:7px 0 9px; font-size:clamp(23px,2.35vw,29px); line-height:1.15; font-weight:400; }
+.collaboration-card p:not(.eyebrow) { color:var(--body); margin-bottom:11px; }
+.collaboration-enquiries { border-top:1px solid var(--guide-line); }
+.collaboration-enquiries dl { margin:0; max-width:860px; }
+.collaboration-enquiries dl > div { display:grid; grid-template-columns:minmax(145px,.35fr) minmax(0,1fr); gap:8px 26px; padding:13px 0; border-bottom:1px solid var(--guide-line); }
+.collaboration-enquiries dt { font-weight:600; }
+.collaboration-enquiries dd { margin:0; color:var(--body); }
+@media(max-width:760px) {
+  .mast .wordmark { font-size:23px; }
+  .mast .wordmark img { width:34px; height:34px; }
+  .mast-inner,.book-page .mast-inner { min-height:0; }
+  .mast .navigation a { font-size:13px; }
+  .research-hero h1,.page-intro h1,.manuscript-hero h1 { font-size:clamp(34px,8.35vw,46px); }
+  .evidence-index a { padding:10px 8px; }
+  .evidence-index strong { font-size:16px; }
+  .evidence-index small { display:none; }
+  .publication-note,.collaboration-enquiries dl > div { grid-template-columns:1fr; }
+  .publication-note { gap:8px; }
 }
