@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f6f7ef">
+  <title>Green AI Lab | Hao Chen, University of Twente</title>
+  <meta name="description" content="Hao Chen's Green AI Lab studies the resource footprint of AI and the value of data and models in energy and industrial decisions. Based at the University of Twente.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Green AI Lab | University of Twente">
+  <meta property="og:description" content="Research on AI footprints, reliable energy decisions and circular technologies.">
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="site.css">
+  <script src="site.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="mast">
+    <div class="wrap mast-inner">
+      <a class="wordmark" href="#top" aria-label="Green AI Lab home"><img src="mark.svg" alt="" width="34" height="34"><span>Green AI <b>Lab</b></span></a>
+      <nav class="navigation" aria-label="Main navigation">
+        <a href="#research">Research</a><a href="#publications">Publications</a><a href="#people">People</a><a href="#teaching">Teaching</a>
+      </nav>
+      <a href="#contact" class="mast-contact">Contact <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main id="content">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> RESEARCH GROUP <span class="sep">/</span> UNIVERSITY OF TWENTE</p>
+        <h1 id="hero-title">AI that earns<br>its <em>footprint.</em></h1>
+        <p class="intro">When does a better model change a real decision? And when do the benefits justify the data, energy and hardware it takes to run? We study both questions in energy and industrial systems.</p>
+        <div class="hero-actions"><a class="button primary" href="#research">Explore the research <span aria-hidden="true">↓</span></a><a class="line-link" href="#publications">Selected publications <span aria-hidden="true">↗</span></a></div>
+      </div>
+      <figure class="hero-art">
+        <img src="field.svg" alt="" width="660" height="577" fetchpriority="high">
+        <figcaption><span>RESEARCH LENS</span><strong>Compute · Evidence · Decision</strong></figcaption>
+      </figure>
+    </section>
+    <div class="stance"><div class="wrap stance-inner"><span class="eyebrow">GREEN AI, BOTH WAYS</span><p>Measure what AI consumes. Test what it changes.</p></div></div>
+
+    <section class="wrap section" id="research" aria-labelledby="research-title">
+      <div class="section-head">
+        <div><p class="eyebrow">01 / RESEARCH</p><h2 id="research-title">Three questions we work on</h2></div>
+        <p>We use machine learning, operations research and lifecycle thinking to connect model performance with the consequences of using it.</p>
+      </div>
+      <div class="research-grid">
+        <article class="research-card">
+          <div class="card-top"><span class="index">01</span><svg aria-hidden="true" viewBox="0 0 64 48"><path d="M7 36h49M11 40V8m8 22 9-11 7 6 12-15 9 2"/><circle cx="47" cy="10" r="3"/></svg></div>
+          <h3>The footprint of AI</h3>
+          <p>What does a model consume over its lifecycle? We study resource-aware model selection and how assumptions about training, inference, electricity and hardware change the answer.</p>
+          <a class="card-link" href="#teaching">Book project <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="research-card">
+          <div class="card-top"><span class="index">02</span><svg aria-hidden="true" viewBox="0 0 64 48"><path d="M6 28h12l6-14 8 24 8-20 5 10h13M6 13h8m36 24h8"/><circle cx="32" cy="38" r="2.5"/></svg></div>
+          <h3>Reliable energy decisions</h3>
+          <p>When do better forecasts make operation more reliable? We study rare events, incomplete observations and shifts in operating conditions, especially in wind power and integrated energy systems.</p>
+          <a class="card-link" href="https://www.utwente.nl/en/bms/iems/research/phdprojects/lyu/">Offshore wind project <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="research-card">
+          <div class="card-top"><span class="index">03</span><svg aria-hidden="true" viewBox="0 0 64 48"><path d="M48 13a18 18 0 1 0 1 23M48 5v10H38m-7 5 7 4v8l-7 4-7-4v-8l7-4Z"/><path d="m24 24 7 4 7-4m-7 4v8"/></svg></div>
+          <h3>Circular technologies</h3>
+          <p>How can data help keep equipment and materials in use? We study how information on quality, remaining service life and recovery options changes decisions about industrial assets and computing hardware.</p>
+          <a class="card-link" href="https://www.utwente.nl/en/bms/iems/research/phdprojects/amirteimoori/">Semiconductor supply chains <span aria-hidden="true">↗</span></a>
+        </article>
+      </div>
+    </section>
+
+    <section class="publications section" id="publications" aria-labelledby="publications-title">
+      <div class="wrap">
+        <div class="section-head">
+          <div><p class="eyebrow">02 / PUBLICATIONS</p><h2 id="publications-title">Selected work</h2></div>
+          <p>A starting point for the lab’s methods and applications. Each entry links to the publisher.</p>
+        </div>
+        <div id="publication-filter" class="filter" role="group" aria-label="Filter publications" hidden>
+          <button type="button" aria-pressed="true" data-filter="all">All</button>
+          <button type="button" aria-pressed="false" data-filter="energy">Energy systems</button>
+          <button type="button" aria-pressed="false" data-filter="industry">Industrial AI</button>
+        </div>
+        <p id="publication-count" class="visually-hidden" aria-live="polite"></p>
+        <ol class="paper-list">
+          <li data-topic="energy"><span class="paper-year">2026</span><div><h3><a href="https://doi.org/10.1016/j.asoc.2026.116434">Rarity-aware multi-scale gated echo state network for imbalanced wind speed forecasting</a></h3><p>Yucheng Lyu, Hao Chen, Hadi Taghavifar and Devrim Murat Yazan · <i>Applied Soft Computing</i> · First online 2026</p></div><a class="doi" href="https://doi.org/10.1016/j.asoc.2026.116434" aria-label="DOI for rarity-aware wind speed forecasting">DOI <span aria-hidden="true">↗</span></a></li>
+          <li data-topic="energy"><span class="paper-year">2026</span><div><h3><a href="https://doi.org/10.1016/j.seta.2026.104888">A comprehensive framework for data challenges and intelligent resource optimization for offshore wind energy</a></h3><p>Yucheng Lyu, Hao Chen and Devrim Murat Yazan · <i>Sustainable Energy Technologies and Assessments</i></p></div><a class="doi" href="https://doi.org/10.1016/j.seta.2026.104888" aria-label="DOI for offshore wind data challenges">DOI <span aria-hidden="true">↗</span></a></li>
+          <li data-topic="industry"><span class="paper-year">2026</span><div><h3><a href="https://doi.org/10.1016/j.asoc.2026.114908">How can the integration of AI large language models and knowledge graph enhance fault diagnosis? A systematic literature review</a></h3><p>Wan Barmawi Muhammad Razaq, Hao Chen, Marcos R. Machado and João Luiz Rebelo Moreira · <i>Applied Soft Computing</i></p></div><a class="doi" href="https://doi.org/10.1016/j.asoc.2026.114908" aria-label="DOI for the fault diagnosis review">DOI <span aria-hidden="true">↗</span></a></li>
+          <li data-topic="industry"><span class="paper-year">2026</span><div><h3><a href="https://doi.org/10.1016/j.measurement.2026.120312">Improved VMD with hybrid grey wolf optimization for bearing signal fault analysis</a></h3><p>Y. Mo, Y. Lyu, H. Wang, W. Zhao and H. Chen · <i>Measurement</i></p></div><a class="doi" href="https://doi.org/10.1016/j.measurement.2026.120312" aria-label="DOI for bearing signal fault analysis">DOI <span aria-hidden="true">↗</span></a></li>
+          <li data-topic="energy"><span class="paper-year">2025</span><div><h3><a href="https://doi.org/10.1016/j.jenvman.2025.126077">Few-shot learning and deep predictive models for cost optimization and carbon emission reduction in energy-water management</a></h3><p>Wei Zhao, Hao Chen, Devrim Murat Yazan, Hadi Taghavifar, Yucheng Lyu and Aldis Bulis · <i>Journal of Environmental Management</i></p></div><a class="doi" href="https://doi.org/10.1016/j.jenvman.2025.126077" aria-label="DOI for few-shot learning in energy-water management">DOI <span aria-hidden="true">↗</span></a></li>
+          <li data-topic="energy"><span class="paper-year">2022</span><div><h3><a href="https://doi.org/10.1016/j.rser.2022.112652">Cluster-based ensemble learning for wind power modeling from meteorological wind data</a></h3><p>Hao Chen · <i>Renewable and Sustainable Energy Reviews</i></p></div><a class="doi" href="https://doi.org/10.1016/j.rser.2022.112652" aria-label="DOI for cluster-based wind power modeling">DOI <span aria-hidden="true">↗</span></a></li>
+        </ol>
+        <a class="line-link after-list" href="https://research.utwente.nl/en/persons/hao-chen-2/">More publications in UT Research Information <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+
+    <section class="wrap section" id="people" aria-labelledby="people-title">
+      <div class="section-head"><div><p class="eyebrow">03 / PEOPLE</p><h2 id="people-title">The research group</h2></div><p>Based in Industrial Engineering and Management Science at the University of Twente.</p></div>
+      <div class="people-grid">
+        <article class="person lead">
+          <div class="monogram" aria-hidden="true">HC<span></span></div>
+          <div><p class="eyebrow">LAB LEAD</p><h3>Hao Chen, PhD</h3><p>Assistant Professor, University of Twente. Hao works on forecasting, optimisation and sustainability in energy and industrial systems.</p><div class="person-links"><a href="https://people.utwente.nl/h.chen-3">University profile <span aria-hidden="true">↗</span></a><a href="https://orcid.org/0000-0001-7958-5731">ORCID <span aria-hidden="true">↗</span></a></div></div>
+        </article>
+        <div class="doctoral">
+          <p class="eyebrow">DOCTORAL RESEARCH</p>
+          <a href="https://www.utwente.nl/en/bms/iems/research/phdprojects/lyu/"><span><strong>Yucheng Lyu</strong><small>Data-driven resource optimisation in offshore wind</small></span><i aria-hidden="true">↗</i></a>
+          <a href="https://www.utwente.nl/en/bms/iems/research/phdprojects/amirteimoori/"><span><strong>Arash Amirteimoori</strong><small>Sustainable semiconductor reverse supply chains</small></span><i aria-hidden="true">↗</i></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="teaching section" id="teaching" aria-labelledby="teaching-title">
+      <div class="wrap">
+        <div class="section-head"><div><p class="eyebrow">04 / TEACHING &amp; OUTREACH</p><h2 id="teaching-title">Learning to test the trade-offs</h2></div></div>
+        <div class="teaching-grid">
+          <article class="book">
+            <div class="book-art" aria-hidden="true"><span>GREEN<br>ARTIFICIAL<br>INTELLIGENCE</span><svg viewBox="0 0 120 76"><path d="M0 65C43 65 34 8 68 8s27 44 52 44M0 75C48 75 38 21 68 21s27 43 52 43M0 54C36 54 30-4 68-4s30 43 52 43"/></svg></div>
+            <div><p class="eyebrow">BOOK PROJECT</p><h3>Green Artificial Intelligence</h3><p>Lifecycle footprints, sustainable applications, measurement and governance. The book connects how AI is built and operated with how its effects should be evaluated.</p></div>
+          </article>
+          <article class="teaching-links">
+            <div><h3>Applications of Artificial Intelligence in Business</h3><p>Students evaluate models as part of a business decision, including their resource requirements and reliability.</p></div>
+            <div><h3>Sustainable Supply Chains for Consumer Products</h3><p>Applied workshops connect life-cycle assessment and supplier choices to practical decisions.</p></div>
+            <div><h3>Introducing the Semiconductor Ecosystem</h3><p>A ChipTech Talent project on semiconductor supply chains, sustainability and career pathways.</p><a class="line-link" href="https://www.utwente.nl/en/service-portal/dossiers/reinforcement-plan-chip-tech/">UT programme <span aria-hidden="true">↗</span></a></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap section" id="contact" aria-labelledby="contact-title">
+      <div class="contact-panel">
+        <div><p class="eyebrow">05 / CONTACT</p><h2 id="contact-title">Work with us</h2><p>Interested in a thesis or research collaboration? Send a short note about the question you want to answer and the data or setting you have in mind.</p></div>
+        <div><a class="button light" href="mailto:h.chen-3@utwente.nl">Email Hao Chen <span aria-hidden="true">↗</span></a><p class="email">h.chen-3@utwente.nl</p></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="wrap footer-inner"><a class="wordmark" href="#top"><img src="mark.svg" alt="" width="26" height="26"><span>Green AI <b>Lab</b></span></a><p>University of Twente · Enschede, Netherlands</p><a href="#top">Back to top <span aria-hidden="true">↑</span></a></div></footer>
+</body>
+</html>
