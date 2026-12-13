@@ -151,3 +151,54 @@ h2 { font:400 clamp(34px,4.4vw,63px)/1.03 var(--serif); letter-spacing:-.047em; 
 @media (prefers-reduced-motion:reduce) {
   html { scroll-behavior:auto; }
 }
+
+/* V2: editorial book page and research supervision roster */
+.methods-note { display:grid; grid-template-columns:.86fr 1.14fr; gap:28px; margin-top:24px; padding:24px 27px; background:#e9eee2; border:1px solid var(--line); border-radius:5px; }
+.methods-note h3,.book-sheet h3 { font:400 clamp(23px,3vw,34px)/1.13 var(--serif); letter-spacing:-.03em; margin-top:5px; }
+.methods-note ol { margin:0; padding-left:20px; color:var(--body); font-size:14px; }
+.methods-note li+li { margin-top:5px; }
+.profile-lead { max-width:none; grid-template-columns:104px minmax(0,1fr); margin-bottom:15px; }
+.profile-lead .monogram { font-size:41px; }
+.profile-lead p:not(.eyebrow) { max-width:860px; }
+.cohort-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:15px; }
+.doctoral .eyebrow { overflow-wrap:normal; }
+.book-page .mast-inner { min-height:72px; }
+.book-hero { display:grid; grid-template-columns:minmax(0,1.5fr) minmax(235px,.5fr); gap:clamp(35px,8vw,118px); align-items:center; padding-block:67px; }
+.book-hero h1 { font:400 clamp(56px,8vw,101px)/.93 var(--serif); letter-spacing:-.067em; margin:17px 0; }
+.book-hero h1 em { color:#386a51; font-weight:400; }
+.book-hero .subtitle { font:400 clamp(21px,3vw,36px)/1.15 var(--serif); letter-spacing:-.025em; max-width:710px; }
+.book-hero .book-credit { font-size:14px; font-weight:660; margin:15px 0; color:#376252; }
+.book-hero .intro { max-width:710px; }
+.book-cover { aspect-ratio:.77; overflow:hidden; background:var(--evergreen); color:var(--acid); border-radius:4px 8px 8px 4px; padding:22px; box-shadow:0 12px 26px #17372b25; position:relative; }
+.book-cover > div { height:100%; border-left:1px solid #cce5be80; padding-left:14px; }
+.book-cover p { font:650 10px/1.25 var(--mono); letter-spacing:.13em; }
+.book-cover strong { display:block; font:400 clamp(25px,3.8vw,49px)/.97 var(--serif); margin:18px 0 9px; letter-spacing:-.04em; }
+.book-cover span { font-size:13px; color:#e7f2db; }
+.book-cover svg { position:absolute; bottom:20px; left:33px; width:calc(100% - 48px); height:auto; stroke:#93c993; stroke-width:1; fill:none; }
+.book-sheet { background:var(--white); border:1px solid var(--line); border-radius:5px; padding:20px 22px; min-width:0; }
+.book-sheet p:not(.eyebrow) { color:var(--body); margin:9px 0 0; font-size:15px; }
+.book-parts { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; }
+.book-parts details { border:1px solid #bccbbd; border-radius:5px; padding:14px 17px; background:var(--white); }
+.book-parts summary { color:#244b3a; font:650 15px/1.45 var(--sans); cursor:pointer; padding:3px 0; }
+.book-parts summary:focus-visible { outline:3px solid #326956; outline-offset:3px; }
+.book-parts ol { margin:9px 0 4px; padding-left:25px; color:var(--body); font-size:14px; }
+.book-parts li+li { margin-top:5px; }
+.evidence-list { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); list-style:none; padding:0; margin:0; gap:10px; }
+.evidence-list li { background:var(--white); border:1px solid var(--line); border-radius:5px; padding:15px 13px; color:var(--body); font-size:14px; }
+.evidence-list b { display:block; color:var(--ink); margin:5px 0 8px; }
+.book-page .research-grid { margin-top:11px; }
+.book-pages-footnote { color:var(--body); margin-top:16px; font-size:14px; }
+@media (max-width:760px) {
+  .methods-note,.cohort-grid,.book-hero,.book-parts,.evidence-list { grid-template-columns:1fr; }
+  .methods-note { padding:18px; gap:11px; }
+  .profile-lead { grid-template-columns:60px minmax(0,1fr); }
+  .profile-lead .monogram { font-size:27px; }
+  .book-page .mast-inner { min-height:0; }
+  .book-hero { padding-block:40px; gap:24px; }
+  .book-hero h1 { font-size:clamp(50px,11vw,73px); }
+  .book-cover { width:min(270px,100%); }
+  .book-cover strong { font-size:41px; }
+  .book-parts details { padding:12px 14px; }
+  .evidence-list b { display:inline; margin-inline:7px; }
+  .evidence-list li { padding:11px 13px; }
+}
