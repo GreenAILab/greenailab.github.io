@@ -1,0 +1,21 @@
+.v18-intro .intro{max-width:45rem}
+.v18-intro .contents-jump{margin:16px 0 0}
+.v18-guide .resource-start{padding-bottom:clamp(24px,4vw,48px)}
+.v18-guide .section-head h2{font-size:clamp(26px,3vw,36px)}
+.v18-routes,.v18-downloads{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}
+.v18-route{min-width:0;border-top:2px solid #6f9787;background:#f0f3ea;padding:17px 19px}
+.v18-route:nth-child(n+3){border-color:#718d9e;background:#eef2f4}
+.v18-route h3,.v18-downloads h3{font-size:22px;line-height:1.16;font-weight:400;margin:6px 0 8px}
+.v18-route p:not(.eyebrow),.v18-downloads p{font-size:15px;margin:0 0 8px;line-height:1.44}
+.v18-route .v18-record{padding-top:7px;border-top:1px solid #b2c2bf}
+.v18-guide .v18-chapters{font-size:14px;color:#294941}
+.v18-route .line-link,.v18-downloads .line-link{font-size:14px}
+.v18-work .v18-downloads article{border-top:1px solid #82958e;min-width:0;padding:9px 0}
+.v18-flow{list-style:none;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;margin-block:15px;background:#aebeb5;border:1px solid #aebeb5}
+.v18-flow li{background:#faf8f1;margin:0;padding:9px 11px;min-width:0}
+.v18-flow strong,.v18-flow span{display:block;font-size:14px;line-height:1.35}
+.v18-flow span{font-size:13px;color:#384b4b}
+.v18-source-tip{font-size:15px;line-height:1.4;margin:0 0 13px}
+.v18-sources .resource-card h4{font-size:20px;line-height:1.18}
+.v18-guide [id]{scroll-margin-top:90px}
+@media(max-width:640px){.v18-routes,.v18-downloads{grid-template-columns:1fr;gap:12px}.v18-route{padding:13px 15px}.v18-flow{grid-template-columns:repeat(2,minmax(0,1fr))}}
