@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="255" viewBox="0 0 720 255" fill="none">
+<defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" stroke="#66896d" stroke-opacity=".16"/></pattern><linearGradient id="wash" x1="0" y1="0" x2="720" y2="255" gradientUnits="userSpaceOnUse"><stop stop-color="#f2f5ee"/><stop offset="1" stop-color="#dce8d9"/></linearGradient><marker id="arr" markerWidth="7" markerHeight="7" viewBox="0 0 8 8" refX="6" refY="4" orient="auto-start-reverse"><path d="m2 1 4 3-4 3" stroke="#46694e" fill="none"/></marker></defs>
+<rect width="720" height="255" rx="8" fill="url(#wash)"/><rect x="22" y="23" width="676" height="208" rx="7" fill="url(#grid)" stroke="#adc2ad"/>
+<g stroke="#46694e" stroke-width="2.3" stroke-linejoin="round"><path d="m53 157 73 32 73-32-73-32z" fill="#b8d0b9"/><path d="m53 129 73 32 73-32-73-32z" fill="#cfe2cf"/><path d="m53 101 73 32 73-32-73-32z" fill="#edf3e6"/><path d="m102 103 24 10 24-10m-40-7 16-7 16 7" opacity=".7"/></g>
+<path d="M220 126h51m181 0h56" stroke="#46694e" stroke-width="2.6" marker-end="url(#arr)"/>
+<g stroke="#46694e" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="314" y="80" width="92" height="92" rx="7" fill="#e8f0e2"/><rect x="334" y="100" width="52" height="52" rx="4" fill="#a6c2a8"/>
+<path d="M328 80V65m16 15V60m16 20V60m16 20V60m16 20V65m-64 107v15m16-15v20m16-20v20m16-20v20m16-20v15M314 94h-15m15 16h-20m20 16h-20m20 16h-20m20 16h-15m107-64h15m-15 16h20m-20 16h20m-20 16h20m-20 16h15"/><path d="M345 126h29m-14-13v26" opacity=".55"/></g>
+<g stroke="#46694e" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"><path d="M548 107a53 53 0 0 1 89-15l8 13m0 0-2-17m2 17-17-2m24 37a53 53 0 0 1-89 16l-8-13m0 0 2 17m-2-17 17 2"/><path d="m581 114 19-9 19 9v20l-19 10-19-10zm0 0 19 10 19-10m-19 10v20" fill="#d0e0cb"/></g>
+</svg>
