@@ -574,3 +574,30 @@ button,summary { font-family:inherit; }
   .publication-note,.collaboration-enquiries dl > div { grid-template-columns:1fr; }
   .publication-note { gap:8px; }
 }
+
+/* V9 — use the installed Georgia face for all rendered text. */
+:root { --serif:Georgia,serif; --sans:var(--serif); --mono:var(--serif); }
+html body,html body :is(h1,h2,h3,h4,h5,h6,button,summary,.wordmark,.eyebrow,.index,.paper-year,.doi,.intro) {
+  font-family:Georgia,serif !important;
+}
+.mast .wordmark img { width:32px; height:32px; }
+.site-footer .wordmark img { width:27px; height:27px; }
+.research-hero h1,.page-intro h1,.manuscript-hero h1 { font-size:clamp(34px,4vw,51px); }
+.section-head h2,h2,.book-paths h2,.book-part > header h2,.project-row h2 { font-size:clamp(28px,3.35vw,39px); }
+.current-link { margin:22px 0 0; }
+.active-research { padding-top:0; border-top:0; }
+.active-theme { display:grid; grid-template-columns:minmax(0,.64fr) minmax(0,1.36fr); padding:25px 0 22px; border-top:1px solid var(--guide-line); column-gap:clamp(20px,5.6vw,80px); }
+.active-theme h3 { font:400 clamp(24px,2.7vw,34px)/1.14 var(--serif); margin:7px 0 11px; }
+.active-theme dl { margin:0; }
+.active-theme dl > div+div { margin-top:14px; }
+.active-theme dt { font-weight:700; font-size:15px; }
+.active-theme dd { margin:3px 0 0; color:var(--body); font-size:15px; max-width:76ch; }
+.active-theme .line-link { font-size:13px; }
+.published-projects-head { padding-block:5px 22px; }
+@media (max-width:760px) {
+  .mast .wordmark img { width:30px; height:30px; }
+  .research-hero h1,.page-intro h1,.manuscript-hero h1 { font-size:clamp(33px,8.1vw,43px); }
+  .active-theme { grid-template-columns:1fr; gap:15px; padding-block:20px; }
+}
+
+.mast .wordmark b,.site-footer .wordmark b { color:inherit; }
