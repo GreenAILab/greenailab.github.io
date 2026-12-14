@@ -1,0 +1,15 @@
+exercise,input,value,unit,source
+support_workflow,resolved_requests,10000,requests,Book Ch. 2; illustrative
+support_workflow,inference,42,kWh,Book Ch. 2; illustrative
+support_workflow,retrieval_and_storage,8,kWh,Book Ch. 2; illustrative
+support_workflow,monitoring_and_logging,5,kWh,Book Ch. 2; illustrative
+support_workflow,electricity_emissions_factor,0.32,kg CO2e/kWh,Book Ch. 2; illustrative
+backup_generation,baseline_fossil_backup,12,MWh,Book Ch. 6; illustrative
+backup_generation,forecast_fossil_backup,8,MWh,Book Ch. 6; illustrative
+backup_generation,backup_emissions_factor,0.55,t CO2e/MWh,Book Ch. 6; illustrative
+backup_generation,AI_workflow_emissions,0.08,t CO2e,Book Ch. 6; illustrative
+backup_generation,rebound_and_shifted_emissions,0.28,t CO2e,Book Ch. 6; illustrative
+hardware_reuse,retain_server_active_power,270,W,Lab teaching example; illustrative
+hardware_reuse,replace_server_active_power,160,W,Lab teaching example; illustrative
+hardware_reuse,working_hours_per_year,2000,h/year,Lab teaching example; illustrative
+hardware_reuse,horizon,2,years,Lab teaching example; illustrative
