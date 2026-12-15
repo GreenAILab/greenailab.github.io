@@ -52,3 +52,22 @@
 @media(max-width:980px){.e25-projects>div{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:760px){.e19-hero{grid-template-columns:1fr;padding-top:27px}.e19-hero h1{max-width:23ch}.e25-hero-break{display:none}.e25-diptych .e19-plate img{aspect-ratio:1.58}.e25-themes{grid-template-columns:1fr}.e25-projects>div,.e25-benchmark{grid-template-columns:1fr}.e25-projects article{border-bottom:1px solid var(--e25-rule)}}
 @media(max-width:390px){.e25-flow{gap:12px}.e25-flow li{padding-left:6px;padding-right:6px}.e25-flow li:not(:last-child)::after{right:-9px;width:6px;height:6px}}
+
+/* V26 — published cases and direct routes from the two hero images. */
+.e26-photo-link{display:block;color:inherit;text-decoration:none}
+.e26-photo-link figure{height:100%;margin:0;display:grid;grid-template-rows:auto 1fr}
+.e26-photo-link:hover strong,.e26-photo-link:focus-visible strong{text-decoration:underline;text-underline-offset:.18em}
+.e26-photo-link:focus-visible{position:relative;z-index:1}
+.e25-diptych .e26-photo-link figcaption strong::after{content:"→";padding-left:.5em;color:#3d5a50}
+.e26-feature{background:rgba(255,255,255,.55);border:1px solid var(--e25-rule);padding:12px 12px 11px;margin:0 0 15px}
+.e26-feature .e26-feature-title>p{margin:0 0 4px;color:var(--e25-color);font-size:11px;line-height:1.35;letter-spacing:.065em}
+.e26-feature h4{margin:0;font-size:17px;font-weight:400;line-height:1.32}
+.e26-result{display:flex;align-items:baseline;gap:3px 11px;flex-wrap:wrap;margin:7px 0 6px}
+.e26-result strong{font-size:clamp(18px,2.1vw,24px);font-weight:400;line-height:1.2;color:#23483d;font-variant-numeric:tabular-nums}
+.e26-result span{font-size:13px;color:#40584d;line-height:1.4}
+.e26-feature>p{font-size:14px;line-height:1.48;margin:0 0 6px}
+.e26-links{display:flex;gap:5px 15px;flex-wrap:wrap;font-size:13px}
+.e26-links a{display:inline-flex;align-items:center;min-height:26px}
+.e26-detailed .e26-result{padding:8px 10px;border-left:2px solid #759b8b;background:#f0f3eb}
+.e26-detailed .eyebrow{margin-bottom:5px}
+@media(max-width:760px){.e25-flow span,.e25-sample span,.e25-diptych figcaption span{font-size:13px}.e25-sample>a{min-height:33px}.e26-feature .e26-feature-title>p{font-size:12px}}
