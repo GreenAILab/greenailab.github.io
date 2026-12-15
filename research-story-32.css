@@ -1,0 +1,26 @@
+.story32-question{font-weight:bold;font-size:1.04rem;line-height:1.3;margin:0 0 .45rem}
+.e25-theme .story32-description{margin:0 0 .95rem;min-height:0}
+.story32-team-line{max-width:65ch}
+.story32-track>header{margin-bottom:1rem}
+.story32-overview{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);align-items:center;gap:clamp(1rem,3vw,2.4rem)}
+.story32-overview>div>p{max-width:56ch}
+.story32-overview figure{margin:0;min-width:0;background:#f7f8f2;border:1px solid #d5ddd2;border-radius:4px}
+.story32-overview img{width:100%;height:auto;display:block}
+.story32-overview figcaption{font-size:.84rem;line-height:1.35;padding:.65rem .85rem;color:#3d5650}
+.story32-areas{list-style:none;padding:0;margin:1.05rem 0 0;display:grid;gap:.7rem;grid-template-columns:repeat(2,minmax(0,1fr))}
+.story32-areas li{border-top:1px solid #cbd9ce;padding:.55rem .25rem 0 0}
+.story32-areas h3{margin:0 0 .25rem;font-size:1.05rem;line-height:1.28}
+.story32-areas p{margin:0;color:#415950;font-size:.92rem;line-height:1.45}
+.story32-evidence{margin-top:1.15rem;border-top:1px solid #cbd9ce}
+.story32-evidence summary{cursor:pointer;padding:.75rem .45rem .75rem 0;color:#214c3e;text-decoration:underline;text-underline-offset:.2em;line-height:1.35}
+.story32-evidence summary:hover{text-decoration-thickness:2px}
+.story32-evidence summary:focus-visible{outline:2px solid #216356;outline-offset:3px}
+.story32-drawer{padding-top:.3rem}
+.story32-drawer .story32-single{grid-template-columns:1fr}
+.story32-bridge{border:1px solid #cbd9ce;background:#f6f7ee;padding:clamp(1rem,3vw,1.75rem);margin-block:clamp(1rem,3vw,2rem);scroll-margin-top:115px}
+.story32-bridge h2{margin:.25rem 0 .5rem;font-size:clamp(1.25rem,2.25vw,1.65rem);font-weight:normal}
+.story32-bridge>p:not(.eyebrow){margin:0 0 .7rem;max-width:72ch;line-height:1.55}
+.story32-links{display:flex;flex-wrap:wrap;gap:.2rem 1rem;font-size:.9rem}
+.story32-drawer [id]{scroll-margin-top:115px}
+@media(max-width:720px){.story32-overview{grid-template-columns:minmax(0,1fr);gap:1rem}.story32-track>header{margin-bottom:.55rem}}
+@media(max-width:360px){.story32-areas{grid-template-columns:minmax(0,1fr)}}
