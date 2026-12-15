@@ -1,0 +1,9 @@
+configuration,top1_accuracy_percent,mean_cpu_latency_ms_per_image,serialized_size_mb,peak_gpu_memory_mb
+FP32 baseline,94.42,14.12,42.70,61.13
+Post-training INT8,94.42,2.35,10.79,
+Quantisation-aware INT8,94.41,2.33,10.79,
+Pruning 10%,94.19,6.82,34.48,43.60
+Pruning 30%,93.61,5.07,20.90,30.02
+Pruning 50%,92.71,3.16,10.74,19.85
+Pruning 70%,90.67,1.64,3.86,13.00
+Pruning 90%,73.35,0.95,0.47,9.61
