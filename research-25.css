@@ -1,0 +1,54 @@
+/* GreenAI Lab — research routes. Existing site typography and brand. */
+.e19-hero{grid-template-columns:minmax(0,1.03fr) minmax(0,.97fr);gap:clamp(22px,4.2vw,56px);padding-top:clamp(30px,5vw,63px)}
+.e19-hero h1{max-width:18ch;font-size:clamp(32px,3.8vw,47px);letter-spacing:-.043em}
+.e19-hero .intro{max-width:51ch}
+.e25-diptych{padding:9px;gap:8px;background:#e9e9df;border-color:#d1d8ce}
+.e25-diptych .e19-plate{position:relative;background:#faf9f2}
+.e25-diptych .e19-plate img{aspect-ratio:1.04;object-fit:cover}
+.e25-diptych .e19-wind img{object-position:55% 54%}
+.e25-diptych .e19-wafer img{object-position:62% 53%}
+.e25-diptych .e19-plate figcaption{padding:7px 9px;border-top:2px solid #2b5b79;color:#334a4c;background:#f8f6ee;line-height:1.35}
+.e25-diptych .e19-plate+.e19-plate figcaption{border-color:#247459}
+.e25-diptych figcaption strong,.e25-diptych figcaption span{display:block}
+.e25-diptych figcaption strong{font-size:15px;font-weight:400;color:#18392e}
+.e25-diptych figcaption span{font-size:11px}
+.e25-directions{padding-bottom:clamp(24px,3vw,42px)}
+.e25-directions>header{display:flex;align-items:flex-end;justify-content:space-between;gap:9px 24px;flex-wrap:wrap;border-top:1px solid #c7d4ca;padding:17px 0 15px}
+.e25-directions>header .eyebrow{margin:0 0 4px}
+.e25-directions>header h2{margin:0;font-size:clamp(24px,3vw,32px);font-weight:400;line-height:1.12;letter-spacing:-.035em}
+.e25-directions>header>a{font-size:13px}
+.e25-themes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(12px,2.1vw,27px)}
+.e25-out{--e25-color:#245778;--e25-bg:#edf2f2;--e25-rule:#bbcccd}
+.e25-in{--e25-color:#286449;--e25-bg:#edf2e8;--e25-rule:#c2d0be}
+.e25-theme{padding:clamp(14px,2.25vw,27px);border-top:3px solid var(--e25-color);background:var(--e25-bg);display:flex;flex-direction:column;min-width:0}
+.e25-theme .eyebrow{color:var(--e25-color);margin:0}
+.e25-theme h3{margin:4px 0 8px;font-size:clamp(22px,2.5vw,30px);font-weight:400;line-height:1.12;letter-spacing:-.026em}
+.e25-theme h3 a{text-decoration-thickness:1px;text-underline-offset:.14em}
+.e25-theme>p:not(.eyebrow){font-size:15px;line-height:1.5;margin:0 0 14px;max-width:54ch}
+.e25-flow{list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:auto 0 16px}
+.e25-flow li{position:relative;display:grid;grid-template-rows:27px auto 1fr;gap:3px;background:#fafaf5;border:1px solid var(--e25-rule);padding:10px 8px 8px;min-width:0}
+.e25-flow li svg{color:var(--e25-color)}
+.e25-flow li:not(:last-child)::after{content:"";position:absolute;top:24px;right:-11px;width:7px;height:7px;border-top:1px solid var(--e25-color);border-right:1px solid var(--e25-color);transform:rotate(45deg)}
+.e25-flow strong{font-size:14px;line-height:1.14;font-weight:400;color:#1b382c}
+.e25-flow span{font-size:12px;line-height:1.18;color:#3e5651}
+.e25-sample>a{border-top:1px solid var(--e25-rule);display:flex;align-items:baseline;justify-content:space-between;gap:4px 12px;flex-wrap:wrap;padding:6px 0;text-decoration:none}
+.e25-sample>a:last-child{padding-bottom:0}
+.e25-sample strong{font-size:14px;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.15em;font-weight:400}
+.e25-sample span{font-size:12px;color:#415950}
+.e25-sample>a:hover strong{color:var(--e25-color);text-decoration-thickness:2px}
+.e19-research-intro .intro{max-width:69ch}
+.e25-partner-jump{margin:11px 0 0;font-size:13px;color:#355044}
+.e25-benchmark{padding:11px 14px 12px;margin:12px 0 18px;border-left:3px solid var(--e25-color);background:var(--e25-bg);display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr);gap:5px 16px;align-items:start}
+.e25-benchmark strong{font-size:16px;font-weight:400;color:#214038}
+.e25-benchmark span{font-size:14px;line-height:1.46;color:#354c43}
+.e25-projects{margin-top:22px;border-top:2px solid var(--e25-rule);padding-top:12px}
+.e25-projects>h3{margin:0;font-size:21px;font-weight:400}
+.e25-projects>div{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 21px}
+.e25-projects article{padding:12px 0 6px;min-width:0}
+.e25-projects small{font-size:11px;color:var(--e25-color);letter-spacing:.03em;line-height:1.36;display:block;margin-bottom:4px}
+.e25-projects article h3{font-size:16px;font-weight:400;margin:0 0 6px;line-height:1.35}
+.e25-projects article p{font-size:14px;line-height:1.48;margin:0;color:#3e554b}
+.e25-projects [id],.e25-partner-jump,.e25-theme,.e25-directions{scroll-margin-top:94px}
+@media(max-width:980px){.e25-projects>div{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.e19-hero{grid-template-columns:1fr;padding-top:27px}.e19-hero h1{max-width:23ch}.e25-hero-break{display:none}.e25-diptych .e19-plate img{aspect-ratio:1.58}.e25-themes{grid-template-columns:1fr}.e25-projects>div,.e25-benchmark{grid-template-columns:1fr}.e25-projects article{border-bottom:1px solid var(--e25-rule)}}
+@media(max-width:390px){.e25-flow{gap:12px}.e25-flow li{padding-left:6px;padding-right:6px}.e25-flow li:not(:last-child)::after{right:-9px;width:6px;height:6px}}
