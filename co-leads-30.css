@@ -1,0 +1,8 @@
+.bib30-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin-block:1.15rem 2rem}
+.bib30-profile{display:flex;align-items:flex-start;gap:.95rem;min-width:0;padding:1rem 1.1rem;border:1px solid #d5ddd2;border-radius:4px;background:#fbfaf4}
+.bib30-profile img{flex:none;width:clamp(54px,8vw,82px);height:auto;aspect-ratio:1;object-fit:cover;border-radius:3px}
+.bib30-profile h2,.bib30-profile h3{margin:.22rem 0 .4rem;font-family:Georgia,serif;font-size:1.17rem;line-height:1.25}
+.bib30-profile p{margin:0 0 .4rem}.bib30-profile p:not(.eyebrow){font-size:.92rem;line-height:1.45}
+.bib30-links{display:flex;flex-wrap:wrap;gap:.2rem .85rem;font-size:.87rem}
+.bib30-note{font-size:.9rem}.bib30-source{margin-inline-start:.5rem;font-size:.82rem}.bib30-profile a:hover{text-decoration-thickness:2px}
+@media(max-width:640px){.bib30-grid{grid-template-columns:minmax(0,1fr);gap:.65rem}.bib30-profile{padding:.8rem}}
