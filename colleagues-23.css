@@ -1,0 +1,35 @@
+/* Shared editorial styles, GreenAI Lab */
+.e23-leads,.e23-mentoring>div,.e23-bookshelf,.e23-joint-grid,.research-grid.e23-topics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(22px,4vw,48px)}
+.e23-lead{padding:20px 0 8px;display:flex;flex-direction:column;border-top:2px solid #19765e}
+.e23-lead+article{border-color:#235470}
+.e23-lead header,.e23-actions,.e23-links{display:flex;align-items:center;gap:14px}
+.e23-id,.e23-id img{display:block;width:84px;height:84px;flex-shrink:0;object-fit:cover;border-radius:4px}
+a.e23-mm{display:grid;place-items:center;letter-spacing:-.11em;padding-right:.1em;color:#195064;font-size:30px;text-decoration:none;background:linear-gradient(140deg,#e1f3eb,#d6e8ee);outline:1px solid #fff9;outline-offset:-6px}
+.e23-lead header p{margin:0;line-height:1.42}
+.e23-lead header h3{margin:5px 0;font-weight:400;line-height:1.1;font-size:clamp(19px,2.1vw,24px)}
+.e23-unit,.e23-mentoring p,.e23-joint-list p,.e23-bookshelf section>p,.e23-archive p{font-size:14px;line-height:1.55;color:#425960}
+.e23-lead>p,.e23-joint{font-size:15px;line-height:1.57;margin:14px 0 0}
+.e23-joint{background:#f1f7f4;padding:14px 18px;margin:12px 0 24px}
+.e23-actions,.e23-links{gap:7px 15px;flex-wrap:wrap}
+.e23-links{font-size:13px;margin-top:auto;padding-top:16px;line-height:1.45}
+.e23-mentoring,.e23-joint-list{margin:22px 0}
+.e23-mentoring h3,.e23-joint-list h3{font-size:20px;font-weight:400;margin:0 0 8px}
+.e23-mentoring p,.e23-joint-list p{margin:4px 0 12px}
+.e23-joint-list .thesis-year{white-space:nowrap}
+.e23-bookshelf{padding:24px 0 14px}
+.e23-bookshelf h2,.e23-archive h2{font-size:24px;margin:0}
+.e23-bookshelf section>p,.e23-archive p{margin:6px 0 14px}
+.e23-bookshelf article{border-top:1px solid #d5e0dc;padding:11px 0 15px}
+.e23-bookshelf small{font-size:13px;color:#18624e}
+.e23-bookshelf h3{font-size:16px;margin:4px 0;line-height:1.35;font-weight:400}
+.e23-bookshelf article p{font-size:13px;color:#425960;margin:0;line-height:1.5}
+.e23-archive{padding-top:26px}
+.e23-lead,.e23-mentoring,.e23-joint-list,.e23-bookshelf section,.e23-archive,#applied-theses{scroll-margin-top:100px}
+@media(max-width:760px){
+.e23-leads,.e23-mentoring>div,.e23-bookshelf,.e23-joint-grid,.research-grid.e23-topics{grid-template-columns:minmax(0,1fr)}
+.e23-lead+article,.e23-bookshelf section+section{margin-top:18px}
+.e23-id,.e23-id img{width:64px;height:64px}
+.e23-mm span{font-size:24px}
+.e23-unit{font-size:13px}
+.e23-lead header{gap:12px}
+}
