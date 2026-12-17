@@ -19,7 +19,7 @@
   const url=new URL(location.href);
   for(const [k,v] of [['author',author.value==='all'?'':author.value],['type',type.value==='all'?'':type.value],['q',q.value.trim()]])
    if(v)url.searchParams.set(k,v);else url.searchParams.delete(k);
-  if(forShare){url.hash='hao-archive';url.searchParams.delete('edition');}
+  if(forShare){url.hash='archive';url.searchParams.delete('edition');}
   return url;
  }
  function sync() {
@@ -49,8 +49,12 @@
  }
  function apply(){clearTimeout(deferred);render();sync();}
  function choose(who) {q.value='';type.value='all';author.value=who;apply();}
- for(const a of document.querySelectorAll('[data-bib-author]')) a.addEventListener('click',()=>{
+ for(const a of document.querySelectorAll('[data-bib-author]')) a.addEventListener('click',e=>{
+  if(e.defaultPrevented||e.button!==0||e.ctrlKey||e.metaKey||e.altKey||e.shiftKey)return;
+  e.preventDefault();
+  history.pushState(null,'',a.href);
   choose(a.dataset.bibAuthor);
+  document.getElementById('archive').scrollIntoView();
   requestAnimationFrame(()=>q.focus({preventScroll:true}));
  });
  q.maxLength=160;
@@ -70,6 +74,7 @@
    shareStatus.textContent='Copy the link in the field above.';
   }
  });
+ document.querySelector('.archive-intro a[href="#working-materials"]')?.addEventListener('click',()=>choose('all'));
  for(const a of document.querySelectorAll('.bib26-start a[href^="#"]'))a.addEventListener('click',()=>{
   choose('all');
   const record=document.getElementById(a.hash.slice(1));

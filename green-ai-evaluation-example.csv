@@ -1,0 +1,19 @@
+section,field,question,record
+Service,Task,What service is delivered and for whom?,Provide an operational wind forecast to a grid dispatcher.
+Service,Functional unit,What counts as one completed task or one unit of service?,One matched operating scenario under the same operating reliability requirement.
+Service,Quality threshold,What minimum accuracy reliability and latency must both systems meet?,Hold the operator’s reliability requirement fixed; the example does not specify a numerical reserve criterion.
+Service,Acceptance and failures,How is a task accepted and how are failures or escalations counted?,Compare only plans meeting the same operating reliability requirement; no failed dispatch cases are reported.
+Comparison,Baseline,What would the operator use without the proposed system?,Existing forecasting workflow; 12 MWh of fossil backup.
+Comparison,Evaluation period,Which time period locations and workloads are compared?,One illustrative scenario; no observed period or location.
+Resources,Measurement boundary,Is electricity measured at the processor server rack or facility?,Incremental AI workflow emissions and displaced fossil backup in the example.
+Resources,Evidence and attribution,What was measured or modelled and how was shared equipment allocated?,All inputs are illustrative. No field measurements or shared-equipment allocations.
+Resources,Workload accounting,How many model calls retries and tool calls are needed per completed task?,Model calls and retries not separately specified.
+Resources,Hardware and operations,What hardware cooling storage networking or replacement burden is in scope?,"Incremental workflow emissions are stipulated; hardware manufacture, cooling and networking are not broken out."
+Resources,Carbon water and materials,Which impacts are measured which are estimated and which are not covered?,Carbon only. No water or materials estimate.
+Resources,Total use,How does resource use per accepted task compare with total use over the same period?,The forecast option uses 8 MWh backup; AI adds 0.08 t CO2e and rebound and shifted emissions add 0.28 t CO2e.
+Decision,Operational change,Who acts on the result and what do they do differently?,Dispatcher relies on the forecast to schedule 4 MWh less fossil backup under the same reliability requirement.
+Outcome,Net change,What changes relative to the baseline after including the AI system footprint?,4 × 0.55 − 0.36 = 1.84 t CO2e net avoided in the example.
+Outcome,Outcome evidence,Is the outcome observed or simulated and where is the supporting record?,"Illustrative calculation, not measured savings. See the accompanying classroom data."
+Outcome,Uncertainty and scale,Which assumptions could reverse the conclusion and does the effect persist at scale?,"At the given emissions factor, less than about 0.65 MWh of displaced backup does not offset the added emissions."
+Outcome,Sensitivity,What changes if workload volume electricity mix or hardware lifetime differs?,Recompute 0.36 divided by the backup emissions factor if the marginal generator changes.
+Governance,Review and responsibility,Who checks the inputs confirms the outcome and decides when to stop?,A reviewer checks that both plans meet the same criterion and records the sources for each input before field use.

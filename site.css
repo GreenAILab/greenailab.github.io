@@ -915,3 +915,10 @@ html body,html body :is(h1,h2,h3,h4,h5,h6,button,summary,.wordmark,.eyebrow,.ind
 .v17-student-map strong{display:block;font-size:.91rem;font-weight:normal}
 .v17-student-map small{display:block;font-size:.78rem}
 @media(max-width:600px){.v17-cases{grid-template-columns:1fr}.v17-bar-row{grid-template-columns:5.2rem minmax(0,1fr) 2.85rem;gap:5px}}
+
+/* Compact chapter jumps and clearer thesis entry points. */
+.book-reading-grid > div { padding:11px 12px; border-left:1px solid var(--guide-line); }
+.book-reading-grid small a { display:inline-block; padding:2px 3px; border-left:none; text-decoration:underline; text-underline-offset:.14em; }
+.book-status { margin-block:1.15rem; font-size:.94rem; }
+.book-status p { margin-block:.38rem; }
+.thesis-prereq { font-size:.91rem; }

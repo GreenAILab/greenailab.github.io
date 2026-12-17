@@ -1,0 +1,8 @@
+.bib26-start .bib-formal-title {
+  color: #35564c;
+  font-size: .88rem;
+  margin-top: .35rem;
+}
+#archive { position: relative; }
+#hao-archive { position: absolute; inset-block-start: 0; scroll-margin-block-start: 6rem; }
+.archive-materials { margin-top: 2rem; }

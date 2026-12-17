@@ -24,3 +24,5 @@
 .story32-drawer [id]{scroll-margin-top:115px}
 @media(max-width:720px){.story32-overview{grid-template-columns:minmax(0,1fr);gap:1rem}.story32-track>header{margin-bottom:.55rem}}
 @media(max-width:360px){.story32-areas{grid-template-columns:minmax(0,1fr)}}
+.v17-axis .research-axis-title{grid-column:2;text-align:center;line-height:1.35;color:#344e45}
+.research-buddygpt{margin-top:1.4rem}
